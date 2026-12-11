@@ -1,9 +1,9 @@
 {
     "architecture": {
         "64bit": {
-            "extract_dir": "qcad-27.0.6-trial-win64-qt6",
-            "url": "https://www.qcad.org/archives/qcad/qcad-27.0.6-trial-win64-qt6.zip",
-            "hash": "1debb08ed230ad0fa346c191ec2c8f62e2d6523f895b6d6a69f63570e93e1043"
+            "extract_dir": "qcad-27.1.0-trial-win64-qt6",
+            "url": "https://www.qcad.org/archives/qcad/qcad-27.1.0-trial-win64-qt6.zip",
+            "hash": "141d35a841f2cce1cb776c9ee4ed565c2e5b9d3fe2d152d78108abbb397240e4"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -Force",
@@ -13,7 +13,7 @@
             "QCAD"
         ]
     ],
-    "version": "27.0.6",
+    "version": "27.1.0",
     "description": "A free, open source application for computer aided drafting (CAD) in two dimensions (2D).",
     "autoupdate": {
         "architecture": {
