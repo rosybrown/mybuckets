@@ -8,7 +8,6 @@
             "url": "https://github.com/dinstone/guji-studio-home/releases/download/v1.7.0/GujiStudio-windows-amd64.zip"
         }
     },
-    "extract_dir": "GujiStudio",
     "shortcuts": [
         [
             "GujiStudio.exe",
