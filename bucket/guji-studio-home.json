@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/dinstone/guji-studio-home/releases/download/v1.8.0/GujiStudio-windows-amd64.zip",
-            "hash": "skip"
+            "hash": "3a293b98c97c1b19347be0323cd423d95d92f4a56115fe3c914395ede171f562"
         }
     },
     "shortcuts": [
