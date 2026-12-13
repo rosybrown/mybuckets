@@ -1,12 +1,10 @@
 {
-    "version": "1.7.0",
     "description": "Guji Studio Home · 一款面向古籍整理与复刻的桌面排版工具：以现代输入（简体/繁体文本 + 现代标点）为源，按传统刻本的版式规范，输出竖排、句读圈点、带封页与牌记的古籍页面，并导出为 PNG / PDF",
     "homepage": "https://github.com/dinstone/guji-studio-home",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dinstone/guji-studio-home/releases/download/v$version/GujiStudio-windows-amd64.zip",
-            "hash": "skip"
+            "url": "https://github.com/dinstone/guji-studio-home/releases/download/v$version/GujiStudio-windows-amd64.zip"
         }
     },
     "extract_dir": "GujiStudio",
