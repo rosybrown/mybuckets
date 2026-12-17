@@ -5,14 +5,26 @@
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dinstone/guji-studio-home/releases/download/v1.8.0/GujiStudio-windows-amd64.zip",
-            "hash": "3a293b98c97c1b19347be0323cd423d95d92f4a56115fe3c914395ede171f562"
+            "url": "https://github.com/dinstone/guji-studio-home/releases/download/v$version/GujiStudio-windows-amd64.zip"
         }
     },
+    "extract_dir": "GujiStudio",
     "shortcuts": [
         [
             "GujiStudio.exe",
             "Guji Studio"
         ]
-    ]
+    ],
+    "checkver": {
+        "url": "https://github.com/dinstone/guji-studio-home/releases",
+        "regex": "v([\\d]+\\.[\\d]+\\.[\\d]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dinstone/guji-studio-home/releases/download/v$version/GujiStudio-windows-amd64.zip"
+            }
+        },
+        "extract_dir": "GujiStudio"
+    }
 }
