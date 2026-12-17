@@ -16,7 +16,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://github.com/dinstone/guji-studio-home/releases",
+        "url": "https://api.github.com/repos/dinstone/guji-studio-home/releases/latest",
         "regex": "v([\\d]+\\.[\\d]+\\.[\\d]+)"
     },
     "autoupdate": {
