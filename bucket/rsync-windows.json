@@ -1,0 +1,40 @@
+{
+    "version": "3.5.0-gdeeda96f",
+    "description": "Native Windows build of rsync (x64, x86, ARM64)",
+    "homepage": "https://github.com/nuket/rsync-windows",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nuket/rsync-windows/releases/download/v3.5.0-gdeeda96f/rsync-windows-x64.zip",
+            "hash": "e9140f0c034d49079099ea7eed4203b2f6d17aa310d33f95629f52a5c5386a62"
+        },
+        "32bit": {
+            "url": "https://github.com/nuket/rsync-windows/releases/download/v3.5.0-gdeeda96f/rsync-windows-x86.zip",
+            "hash": "553cc5b1f90f315cc387118ef6941ca1230f39d7af3ffd00329af47dab4199af"
+        },
+        "arm64": {
+            "url": "https://github.com/nuket/rsync-windows/releases/download/v3.5.0-gdeeda96f/rsync-windows-arm64.zip",
+            "hash": "44a86218da7b641e82481d10900ce7021641b13d4fda709a06f24d81e1c30319"
+        }
+    },
+    "bin": [
+        "rsync.exe",
+        "ssh.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/nuket/rsync-windows"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nuket/rsync-windows/releases/download/v$version/rsync-windows-x64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/nuket/rsync-windows/releases/download/v$version/rsync-windows-x86.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/nuket/rsync-windows/releases/download/v$version/rsync-windows-arm64.zip"
+            }
+        }
+    }
+}
