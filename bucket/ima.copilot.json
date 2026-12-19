@@ -1,12 +1,12 @@
 {
-    "version": "2.6.9",
+    "version": "2.7.0",
     "description": "An AI knowledge base",
     "homepage": "https://ima.qq.com/",
     "license": "unknown",
     "architecture": {
         "64bit": {
-            "url": "https://app-dl.ima.qq.com/win_channel/ima.copilot_win_x64_1018_2.6.9_5083.exe#/dl.7z",
-            "hash": "e750f56a0170df11a6579df1dbe82d1734ac559132b474671abf8b587948b1ee"
+            "url": "https://app-dl.ima.qq.com/win_channel/ima.copilot_win_x64_1018_2.7.0_5512.exe#/dl.7z",
+            "hash": "d54f31a6b4754028cf87d6c96c1b582f39d18e51adbf700df8065b049b1a7d00"
         }
     },
     "installer": {
